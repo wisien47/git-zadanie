@@ -20,8 +20,20 @@ int main() {
         cout << endl;
         cout << "MENU" << endl;
         cout << "Podaj numer czynnosci, ktora chcesz wykonac" << endl;
+        cout << "1. Sprawdz czy liczba jest pierwsza" << endl;
         cout << "0. Wyjscie" << endl;
         cin >> wyjscie;
+
+        if (wyjscie == 1)
+        {
+            cout << "Podaj liczbe: ";
+            cin >> a;
+
+            if (czyPierwsza(a))
+                cout << "Liczba jest pierwsza" << endl;
+            else
+                cout << "Liczba NIE jest pierwsza" << endl;
+        }
     } while(wyjscie != 0);
     return 0;
 }
