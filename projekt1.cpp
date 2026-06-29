@@ -2,6 +2,16 @@
 
 using namespace std;
 
+int silnia(int n)
+{
+    int wynik = 1;
+    for(int i = 1; i <= n; i++)
+    {
+        wynik *= i;
+    }
+    return wynik;
+}
+
 int main() {
     int a, b;
     cout << "Podaj liczbe calkowita ";
